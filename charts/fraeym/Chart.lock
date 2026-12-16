@@ -1,24 +1,24 @@
 dependencies:
 - name: auth
   repository: file://../auth
-  version: 1.2.1
+  version: 1.2.2
 - name: crud
   repository: file://../crud
-  version: 1.2.1
+  version: 1.2.2
 - name: deployments
   repository: file://../deployments
-  version: 1.2.1
+  version: 1.2.2
 - name: projections
   repository: file://../projections
-  version: 1.2.1
+  version: 1.2.2
 - name: streams
   repository: file://../streams
-  version: 1.2.1
+  version: 1.2.2
 - name: sync
   repository: file://../sync
-  version: 1.2.1
+  version: 1.2.2
 - name: imgproxy
   repository: https://helm.imgproxy.net/
   version: 0.8.34
-digest: sha256:4223d02e86d5167d5fd1e7de3303983a20892853d5c79bf213d358aed5de197e
-generated: "2026-09-24T16:12:21.822398+02:00"
+digest: sha256:16804d3e934e9d019f508b80fe37db5847bc87c7a4dc7620741306a190343d66
+generated: "2026-12-16T14:20:27.129232+01:00"
