@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   auth:
   - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T13:50:11.162911989Z"
+    description: 'Fraeym Auth: Authentication and Authorization'
+    digest: 7a8f171252b9ec7e85da0cf83901cae0daa52adf7cc8986cf6141c2a12b40aa7
+    name: auth
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/auth-1.2.2/auth-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-09-24T14:13:44.190091314Z"
     description: 'Fraeym Auth: Authentication and Authorization'
@@ -852,6 +862,16 @@ entries:
     - https://github.com/fraym/helm-charts/releases/download/auth-0.1.0/auth-0.1.0.tgz
     version: 0.1.0
   crud:
+  - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T13:50:11.398155782Z"
+    description: 'Fraeym CRUD: Easily create a CRUD API for your data'
+    digest: bea759a15bd88bac7211296d27c125a7e1f4d1227f1e144456376374ce79a5ea
+    name: crud
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/crud-1.2.2/crud-1.2.2.tgz
+    version: 1.2.2
   - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-09-24T14:13:44.424144292Z"
@@ -1784,6 +1804,16 @@ entries:
     version: 0.1.1
   deployments:
   - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T13:50:11.696050529Z"
+    description: 'Fraeym Deployments: Schema Deployments for Fraeym'
+    digest: 3d22f868eb84ad290867bbbd09cd5e61af45521e702896b87220bc6ba57154fd
+    name: deployments
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/deployments-1.2.2/deployments-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-09-24T14:13:44.70016906Z"
     description: 'Fraeym Deployments: Schema Deployments for Fraeym'
@@ -2714,6 +2744,51 @@ entries:
     - https://github.com/fraym/helm-charts/releases/download/deployments-0.1.1/deployments-0.1.1.tgz
     version: 0.1.1
   fraeym:
+  - apiVersion: v2
+    created: "2026-12-16T13:50:11.948335901Z"
+    dependencies:
+    - alias: auth
+      condition: auth.create
+      name: auth
+      repository: file://../auth
+      version: 1.2.2
+    - alias: crud
+      condition: crud.create
+      name: crud
+      repository: file://../crud
+      version: 1.2.2
+    - alias: deployments
+      condition: deployments.create
+      name: deployments
+      repository: file://../deployments
+      version: 1.2.2
+    - alias: projections
+      condition: projections.create
+      name: projections
+      repository: file://../projections
+      version: 1.2.2
+    - alias: streams
+      condition: streams.create
+      name: streams
+      repository: file://../streams
+      version: 1.2.2
+    - alias: sync
+      condition: sync.create
+      name: sync
+      repository: file://../sync
+      version: 1.2.2
+    - alias: imgproxy
+      condition: imgproxy.create
+      name: imgproxy
+      repository: https://helm.imgproxy.net/
+      version: 0.8.34
+    description: 'Fraeym: All Freaym services in one chart'
+    digest: 48a54b9c177236272801bf864714dbd74c94581be7c20e96d2241bcdc2dfe739
+    name: fraeym
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/fraeym-1.2.2/fraeym-1.2.2.tgz
+    version: 1.2.2
   - apiVersion: v2
     created: "2026-09-24T14:13:44.9745608Z"
     dependencies:
@@ -7036,6 +7111,16 @@ entries:
     version: 0.2.1
   projections:
   - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T13:50:12.15183163Z"
+    description: 'Fraeym Projections: Projections for event sourced applications'
+    digest: fb0fc5bc8a5c5374a17be89c72828d9d00cf1e378db1de95b58190342b24d274
+    name: projections
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/projections-1.2.2/projections-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-09-24T14:13:45.228781087Z"
     description: 'Fraeym Projections: Projections for event sourced applications'
@@ -8097,6 +8182,16 @@ entries:
     version: 0.1.1
   streams:
   - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T13:50:12.393731898Z"
+    description: 'Fraeym Streams: event sourcing and pub/sub'
+    digest: a3c4821084d5f80fdb46c4dc5f2df5c20623626f9a2280aa12f2c283486f6abf
+    name: streams
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/streams-1.2.2/streams-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-09-24T14:13:45.59158992Z"
     description: 'Fraeym Streams: event sourcing and pub/sub'
@@ -8968,6 +9063,16 @@ entries:
     version: 0.1.0
   sync:
   - apiVersion: v2
+    appVersion: 1.2.2
+    created: "2026-12-16T13:50:12.621251802Z"
+    description: 'Fraeym Sync: locking for distributed services'
+    digest: fc7b50a0481a7e553d44706863d735cadce67a539bada72533bdd52d5a051c08
+    name: sync
+    type: application
+    urls:
+    - https://github.com/fraym/helm-charts/releases/download/sync-1.2.2/sync-1.2.2.tgz
+    version: 1.2.2
+  - apiVersion: v2
     appVersion: 1.2.1
     created: "2026-09-24T14:13:45.915651706Z"
     description: 'Fraeym Sync: locking for distributed services'
@@ -9737,4 +9842,4 @@ entries:
     urls:
     - https://github.com/fraym/helm-charts/releases/download/sync-0.1.0/sync-0.1.0.tgz
     version: 0.1.0
-generated: "2026-09-24T14:13:45.917688515Z"
+generated: "2026-12-16T13:50:12.622454981Z"
